@@ -7,8 +7,7 @@ export const SITE_INFO = {
   bookingPortalUrl: 'https://www.bhitarkanikamangroveshomestay.com/book/',
   officialParkLink: 'http://www.bhitarkanika.in/',
   copyrightYear: 2026,
-  developerName: 'E-tech Innovations',
-  developerUrl: 'https://promotingorissa.in',
+  designerCredit: 'Designed by Briskode Technology Pvt Ltd',
 };
 
 export const CONTACT_INFO = {

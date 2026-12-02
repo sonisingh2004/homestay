@@ -166,16 +166,8 @@ export default function Footer() {
           <p>
             Copyright {SITE_INFO.copyrightYear} — {SITE_INFO.name}.
           </p>
-          <p>
-            Developed by{' '}
-            <a
-              href={SITE_INFO.developerUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sand hover:text-bronze transition-colors"
-            >
-              {SITE_INFO.developerName}
-            </a>
+          <p className="text-sand">
+            {SITE_INFO.designerCredit}
           </p>
         </div>
       </div>
