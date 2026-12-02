@@ -3,7 +3,7 @@ export const SITE_INFO = {
   shortName: 'Bhitarkanika Mangroves',
   tagline: 'Best Hotel In Bhitarkanika',
   logoUrl:
-    'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2025/09/logo-bhitarkanikamangroves.png?fit=150%2C100&ssl=1',
+    '/images/brand/logo-bhitarkanikamangroves.png',
   bookingPortalUrl: 'https://www.bhitarkanikamangroveshomestay.com/book/',
   officialParkLink: 'http://www.bhitarkanika.in/',
   copyrightYear: 2026,
@@ -67,7 +67,7 @@ export const HERO_SLIDES = [
     alt: 'Golden sunset over the mangrove forest canopy in Bhitarkanika',
   },
   {
-    src: 'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2022/09/WhatsApp-Image-2022-09-19-at-12.41.19.jpeg?fit=1080%2C720&ssl=1',
+    src: '/images/explore/WhatsApp-Image-2022-09-19-at-12.41.19.jpeg',
     alt: 'Migratory birds taking flight over the Bhitarkanika wetlands',
   },
   {
@@ -84,14 +84,14 @@ export const WELCOME_CONTENT = {
     'Our mission is simple: to make your stay in Bhitarkanika truly memorable. With warm, attentive service and personalized care, we ensure you feel at home while enjoying the beauty of Odisha’s famous mangroves.',
   ],
   monsoonImage:
-    'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2023/08/monsoon.png?fit=459%2C397&ssl=1',
+    '/images/brand/monsoon.png',
 };
 
 export const ABOUT_PAGE_CONTENT = {
   title: 'About us',
   heading: 'Welcome to Bhitarkanika Mangroves Home Stay',
   bannerImage:
-    'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2022/09/1.jpg?resize=1100%2C458',
+    '/images/brand/1.jpg',
   paragraphs: [
     'Welcome to Bhitarkanika Mangroves Home Stay, an Indian styled home stay yet luxury hotel perched forest side amidst serene nature. It provides a congenial ambience to relax and refresh yourself with spectacular sight of lushy surroundings and panoramic views of the lofty forests. We take utmost care to make your stay pleasant. Friendly and attentive staff at your side to cater to your needs.',
     'The hotel offers 1 VIP Suite, 3 AC Rooms, and 5 Non-AC Rooms which all are crafted with small details and extra touches that verge on luxury. Our VIP Suite, designed with classic elegance, provides a comfortable accommodation for two. AC rooms modeled with creativity manifest unique and exotic style.',

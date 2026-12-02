@@ -19,7 +19,7 @@ export const ROOMS_DATA = [
     description:
       'A spacious, elegantly furnished retreat ideal for couples seeking privacy and luxury.',
     image:
-      'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2022/09/bhitarkanika-mangroves-homestay092.jpg?fit=1024%2C681&ssl=1',
+      '/images/gallery/bhitarkanika-mangroves-homestay092.jpg',
     bookingUrl: 'https://www.bhitarkanikamangroveshomestay.com/book/',
   },
   {
@@ -32,7 +32,7 @@ export const ROOMS_DATA = [
     description:
       'Perfect for those who prefer comfort with modern amenities and cooling during warmer months.',
     image:
-      'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2022/09/bhitarkanika-mangroves-homestay079.jpg?fit=1024%2C681&ssl=1',
+      '/images/gallery/bhitarkanika-mangroves-homestay079.jpg',
     bookingUrl: 'https://www.bhitarkanikamangroveshomestay.com/book/',
   },
   {
@@ -45,7 +45,7 @@ export const ROOMS_DATA = [
     description:
       'Budget-friendly yet cozy, crafted with traditional touches and homely charm.',
     image:
-      'https://i0.wp.com/www.bhitarkanikamangroveshomestay.com/wp-content/uploads/2022/09/bhitarkanika-mangroves-homestay077.jpg?fit=1024%2C681&ssl=1',
+      '/images/gallery/bhitarkanika-mangroves-homestay077.jpg',
     bookingUrl: 'https://www.bhitarkanikamangroveshomestay.com/book/',
   },
 ];
